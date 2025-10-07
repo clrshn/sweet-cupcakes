@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Payment | Sweet Cupcakes</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* PAYMENT PAGE STYLE ADD-ONS */
+    
+
+    .payment-hero h1 {
+      font-size: 3em;
+      font-weight: 700;
+    }
+
+    .payment-hero p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #fff8fb;
+    }
+
+    .payment-options {
+      max-width: 1000px;
+      margin: 60px auto;
+      text-align: center;
+    }
+
+    .payment-options h2 {
+      font-size: 2em;
+      color: #8a1a1a;
+      margin-bottom: 20px;
+    }
+
+    .payment-cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .payment-card {
+      background-color: #fff8fb;
+      border: 2px solid #f7c7c7;
+      border-radius: 20px;
+      width: 280px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(255, 192, 203, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .payment-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 6px 15px rgba(255, 105, 180, 0.3);
+      background-color: #ffe6ea;
+    }
+
+    .payment-card img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 15px;
+    }
+
+    .payment-card h3 {
+      color: #b41d2b;
+      font-size: 1.4em;
+      margin-bottom: 10px;
+    }
+
+    .payment-card p {
+      color: #6b4040;
+      font-size: 0.95em;
+      line-height: 1.6;
+    }
+
+    .secure-note {
+      margin-top: 40px;
+      background: #fff0f3;
+      border: 1px solid #f9c1cc;
+      border-radius: 15px;
+      padding: 25px;
+      font-size: 1em;
+      color: #7b3434;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .secure-note span {
+      color: #b91c1c;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🧁 Sweet Cupcakes</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="promos.html">Promos</a>
+      <a href="offerings.html">Offerings</a>
+      <a href="payment.html" class="active">Online Payment</a>
+    </nav>
+  </header>
+
+  <section class="hero payment-hero">
+    <div class="hero-content">
+      <h1>Online Payment</h1>
+      <p>Secure and easy ways to complete your sweet purchase.</p>
+    </div>
+  </section>
+
+  <section class="payment-options">
+    <h2>Choose Your Payment Method</h2>
+    <div class="payment-cards">
+      <div class="payment-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" alt="GCash Logo">
+        <h3>GCash</h3>
+        <p>Pay instantly with your GCash wallet — perfect for quick, cashless checkouts!</p>
+      </div>
+
+      <div class="payment-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174861.png" alt="PayPal Logo">
+        <h3>PayPal</h3>
+        <p>Use your PayPal balance or linked bank account for secure and global transactions.</p>
+      </div>
+
+      <div class="payment-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2331/2331941.png" alt="Cash on Delivery">
+        <h3>Cash on Delivery</h3>
+        <p>Prefer paying later? Pay upon receiving your cupcakes — sweet and simple!</p>
+      </div>
+    </div>
+
+    <div class="secure-note">
+      <p>🔒 <span>Security First!</span> All payments are processed through trusted and encrypted gateways. We never store your financial details — only your cupcake happiness!</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Sweet Cupcakes by JENIVEB R. OLORESISIMO — All Rights Reserved</p>
+  </footer>
+</body>
+</html>
